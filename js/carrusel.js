@@ -1,9 +1,9 @@
 var imagenes=[
-    "img/1.jpg",
-    "img/2.jpg",
-    "img/3.jpg",
-    "img/5.jpg",
-    "img/4.jpg"
+    "imgs/1.jpg",
+    "imgs/2.jpg",
+    "imgs/3.jpg",
+    "imgs/5.jpg",
+    "imgs/4.jpg"
 ];
 var i=0;
 
